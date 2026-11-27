@@ -1,14 +1,13 @@
 [project]
 name = "hat-stc"
-version = "0.7.4"
+version = "0.7.5"
 description = "Hat statechart engine"
 readme = "README.rst"
 requires-python = ">=3.10"
-license = {text = "Apache-2.0"}
-dependencies = ["hat-aio ~=0.7.13"]
+license = "Apache-2.0"
+dependencies = ["hat-aio ~=0.7.15"]
 classifiers = [
-    "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: Apache Software License"
+    "Programming Language :: Python :: 3"
 ]
 
 [project.urls]
@@ -17,8 +16,8 @@ Repository = "https://github.com/hat-open/hat-stc.git"
 Documentation = "http://hat-stc.hat-open.com"
 
 [dependency-groups]
-run = ["hat-aio ~=0.7.13"]
-build = ["hat-doit ~=0.16.4"]
+run = ["hat-aio ~=0.7.15"]
+build = ["hat-doit ~=0.17.1"]
 dev = [
     {include-group = "run"},
     {include-group = "build"},
@@ -26,7 +25,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["hat-doit ~=0.16.4"]
+requires = ["hat-doit ~=0.17.1"]
 build-backend = "hat.doit.pep517"
 
 [tool.pytest.ini_options]
